@@ -12,7 +12,11 @@ Audiobook Maker est une application Windows qui transforme vos livres EPUB en li
 ## Configuration requise
 
 - Windows 10 ou 11 en 64 bits.
-- Carte NVIDIA GeForce RTX série 30, 40 ou 50 avec un pilote à jour.
-- Une connexion Internet et plusieurs gigaoctets d’espace libre pour l’installation initiale.
+- Carte NVIDIA GeForce RTX série 30, 40 ou 50 avec **au moins 8 Go de VRAM** et un pilote à jour.
+- Connexion Internet et **25 Go d’espace disque libre conseillés** pour la première installation. Le dossier installé occupe environ **20 Go** avec les modèles, PyTorch CUDA et Ollama.
+
+## Configuration testée
+
+Audiobook Maker a été testé sous Windows 11 avec un Intel Core i5-14500 et une NVIDIA GeForce RTX 4060 de 8 Go. Les profils de configuration fournis ont été réglés sur cette carte avec 8 Go de VRAM.
 
 Après l’installation, la conversion peut fonctionner hors ligne. Un EPUB de démonstration et la voix française Claire sont fournis.
